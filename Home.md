@@ -446,22 +446,24 @@ getColumn(x, padding='mirror')
 **See also:** [getRow](#getRow_), [putRow](#putRow_)
 
 ## <a name="putRow_"></a> putRow
-putRow(y, new_row)
+putRow(y, new_row, padding='mirror')
 * Inserts `new_row` into the y'th row.
 
 **Parameters:**
 * **y (integer scalar)** : Where the row should be inserted
 * **new_row(1D array)** : The row which should be inserted
+* **padding(string)** : The padding to apply
 
 **See also:** [getRow](#getRow_), [putColumn](#putColumn_)
 
 ## <a name="putColumn_"></a> putColumn
-putColumn(x, new_column)
+putColumn(x, new_column, padding='mirror')
 * Inserts `new_column` into the x'th column.
 
 **Parameters:**
 * **x (integer scalar)** : Where the column should be inserted
 * **new_column(1D array)** : The column which should be inserted
+* **padding(string)** : The padding to apply
 
 **See also:** [getRow](#getRow_), [putRow](#putRow_)
 
