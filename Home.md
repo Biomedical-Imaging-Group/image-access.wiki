@@ -451,8 +451,8 @@ putRow(y, new_row, padding='mirror')
 
 **Parameters:**
 * **y (integer scalar)** : Where the row should be inserted
-* **new_row(1D array)** : The row which should be inserted
-* **padding(string)** : The padding to apply
+* **new_row (1D array)** : The row which should be inserted
+* **padding (string)** : The padding to apply
 
 **See also:** [getRow](#getRow_), [putColumn](#putColumn_)
 
@@ -462,8 +462,8 @@ putColumn(x, new_column, padding='mirror')
 
 **Parameters:**
 * **x (integer scalar)** : Where the column should be inserted
-* **new_column(1D array)** : The column which should be inserted
-* **padding(string)** : The padding to apply
+* **new_column (1D array)** : The column which should be inserted
+* **padding (string)** : The padding to apply
 
 **See also:** [getRow](#getRow_), [putRow](#putRow_)
 
@@ -478,6 +478,6 @@ putSubImage(x, y, img)
 * Inserts the sub-image `img` at location (`x`,`y`) into the image.
 
 **Parameters:**
-* **x(integer scalar)** : The x position of the top-left corner where the sub-image should be inserted
-* **y(integer scalar)** : The y position of the top-left corner where the sub-image should be inserted
-* **img(`Image` object)** : The sub-image that should be inserted
+* **x (integer scalar)** : The x position of the top-left corner where the sub-image should be inserted
+* **y (integer scalar)** : The y position of the top-left corner where the sub-image should be inserted
+* **img (`Image` object)** : The sub-image that should be inserted
