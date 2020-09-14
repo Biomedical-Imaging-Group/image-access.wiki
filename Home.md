@@ -229,7 +229,7 @@ Prototypical methods have to be called from an instantiated `Image` object and a
 * [`shape`](#shape_)
 * [`sort`](#sort)
 * [`toArray`](#toArray)
-* [`transposeImage`](#traspose_)
+* [`transposeImage`](#transpose_)
 
 ## <a name="copy"></a> copy
 copy()
