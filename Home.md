@@ -1,4 +1,4 @@
-# IPLabImageAccess
+# IPLabImageAccess class
 The `IPLabImageAccess` class provides an interface to multidimensional arrays in JavaScript which represent graylevel or colour images. It provides utility functions and easy pixel access. For this documentation it is assumed, for simplicity and readability, that the `IPLabImageAccess` will be imported as 
 ```javascript 
 const Image = require('IPLabImageAccess.js')
@@ -358,7 +358,7 @@ sort(b)
 * **b (optional) (Image object)** : Structuring element defining which pixels are used from the image. Set the pixels that should be used to `1` or `true`. When none is given, all pixels are used.
 
 **Returns:**
-* **ouput(1D/2D array)** : The sorted array. For grayscale images this is a 1D array. For colour images this is a 2D array, containing one sorted array per color channel.
+* **ouput (Image object)** : The sorted array. For grayscale images this is a 1D Image object. For colour images this is a an array, containing one 1D Image object per color channel.
 
 **Examples:**<br>
 Accessing the 2nd smallest value of a grayscale image
@@ -428,7 +428,7 @@ getRow(y, padding='mirror')
 * **padding (string)** : The type of padding that should be applied when extracting regions that are outside the image. Default is `'mirror'`, which mirrors the image on its edges; `'repeat'` will repeat the image on its edges; `'zero'` will return '0' for pixels that are outside the image.
 
 **Returns:**
-* **row (1D array)** : The row at position y
+* **row (1D Image object)** : The row at position y
 
 **See also:** [getColumn](#getColumn_), [putRow](#putRow_)
 
@@ -441,29 +441,27 @@ getColumn(x, padding='mirror')
 * **padding (string)** : The type of padding that should be applied when extracting regions that are outside the image. Default is `'mirror'`, which mirrors the image on its edges; `'repeat'` will repeat the image on its edges; `'zero'` will return '0' for pixels that are outside the image.
 
 **Returns:**
-* **col (1D array)** : The column at position x
+* **col (1D Image object)** : The column at position x
 
 **See also:** [getRow](#getRow_), [putRow](#putRow_)
 
 ## <a name="putRow_"></a> putRow
-putRow(y, new_row, padding='mirror')
+putRow(y, new_row)
 * Inserts `new_row` into the y'th row.
 
 **Parameters:**
 * **y (integer scalar)** : Where the row should be inserted
-* **new_row (1D array)** : The row which should be inserted
-* **padding (string)** : The padding to apply
+* **new_row(1D Image Object)** : The row which should be inserted
 
 **See also:** [getRow](#getRow_), [putColumn](#putColumn_)
 
 ## <a name="putColumn_"></a> putColumn
-putColumn(x, new_column, padding='mirror')
+putColumn(x, new_column)
 * Inserts `new_column` into the x'th column.
 
 **Parameters:**
 * **x (integer scalar)** : Where the column should be inserted
-* **new_column (1D array)** : The column which should be inserted
-* **padding (string)** : The padding to apply
+* **new_column(1D Image object)** : The column which should be inserted
 
 **See also:** [getRow](#getRow_), [putRow](#putRow_)
 
@@ -478,6 +476,6 @@ putSubImage(x, y, img)
 * Inserts the sub-image `img` at location (`x`,`y`) into the image.
 
 **Parameters:**
-* **x (integer scalar)** : The x position of the top-left corner where the sub-image should be inserted
-* **y (integer scalar)** : The y position of the top-left corner where the sub-image should be inserted
-* **img (`Image` object)** : The sub-image that should be inserted
+* **x(integer scalar)** : The x position of the top-left corner where the sub-image should be inserted
+* **y(integer scalar)** : The y position of the top-left corner where the sub-image should be inserted
+* **img(`Image` object)** : The sub-image that should be inserted
