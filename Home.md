@@ -492,9 +492,15 @@ getSubImage(x, y, nx, ny)
 * **nx(integer scalar)** : The horizontal size of the subimage
 * **ny(integer scalar)** : The vertical size of the subimage
 
+**Returns**
+* **sub_img(`Image` object)** : The `nx` by `ny` subimage image at location (`x`,`y`)
+
 ## <a name="visualize_"></a> visualize
 visualize(decimals=3)
 * Returns a formatted string that can be used to display the image in the console.
 
 **Parameters:**
 * **decimals(integer scalar)** : The desired number of decimals after the comma
+
+**Returns**
+* **f_string(string)** : The image as a formatted string
