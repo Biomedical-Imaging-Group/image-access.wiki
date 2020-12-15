@@ -223,6 +223,7 @@ Prototypical methods have to be called from an instantiated `Image` object and a
 * [`ndims`](#ndims_)
 * [`normalize`](#normalize_)
 * [`getColumn`](#getColumn_)
+* [`getSubImage`](#getSubImage_)
 * [`putRow`](#putRow_)
 * [`putSubImage`](#putSubImage_)
 * [`setPixel`](#setPixel)
@@ -230,6 +231,7 @@ Prototypical methods have to be called from an instantiated `Image` object and a
 * [`sort`](#sort)
 * [`toArray`](#toArray)
 * [`transposeImage`](#transpose_)
+* [`visualize`](#visualize_)
 
 ## <a name="copy"></a> copy
 copy()
@@ -479,3 +481,20 @@ putSubImage(x, y, img)
 * **x(integer scalar)** : The x position of the top-left corner where the sub-image should be inserted
 * **y(integer scalar)** : The y position of the top-left corner where the sub-image should be inserted
 * **img(`Image` object)** : The sub-image that should be inserted
+
+## <a name="getSubImage_"></a> getSubImage
+getSubImage(x, y, nx, ny)
+* Returns the sub-image `img` of dimensions `nx` by `ny` at location (`x`,`y`).
+
+**Parameters:**
+* **x(integer scalar)** : The x position of the top-left corner from where the sub-image should be extracted
+* **y(integer scalar)** : The y position of the top-left corner from where the sub-image should be extracted
+* **nx(integer scalar)** : The horizontal size of the subimage
+* **ny(integer scalar)** : The vertical size of the subimage
+
+## <a name="visualize_"></a> visualize
+visualize(decimals=3)
+* Returns a formatted string that can be used to display the image in the console.
+
+**Parameters:**
+* **decimals(integer scalar)** : The desired number of decimals after the comma
