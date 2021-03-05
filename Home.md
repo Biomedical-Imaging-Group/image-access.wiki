@@ -64,12 +64,13 @@ Static methods can be used without instantiating a class object and can be appli
 * [`Image.transpose`](#transpose)
 
 ## <a name="arrayCompare"></a> Image.arrayCompare
-Image.arrayCompare(a1, a2, tol=1e-5)
+Image.arrayCompare(a1, a2, err={'msg':null}, tol=1e-5)
 * Compares two arrays.
 
 **Parameters:**
 * **a1 (multidimensional array)** : First array to compare
 * **a1 (multidimensional array)** : Second array to compare
+* **err (object)** : Object with a 'msg' field, where the error message will be stored
 * **tol (scalar)** : the tolerance to use in the comparison between each element
 
 **Returns:**
@@ -302,12 +303,13 @@ getPixel(x, y, padding='mirror')
 * **pixel (scalar or 1D array)** : The pixel at location (x,y) of the image as a scalar for grayscale images or 3 values in a 1D array for colour images
 
 ## <a name="imageCompare"></a> imageCompare
-imageCompare(newImage, tol=1e-5)
+imageCompare(newImage, err={'msg':null}, tol=1e-5)
 * Compares two images
 
 **Parameters:**
 * **newImage (2D or 3D(with 3 channels) array)** : The image to which the object will be compared to
-* **tol (scalar)** : the tolerance to use in the comparison between each pixel
+* **err (object)** : Object with a 'msg' field, where the error message will be stored
+* **tol (scalar)** : The tolerance to use in the comparison between each pixel
 
 **Returns:**
 * **output (boolean)** : `true` if the images are the same, `false` if not
