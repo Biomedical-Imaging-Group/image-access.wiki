@@ -450,22 +450,24 @@ getColumn(x, padding='mirror')
 **See also:** [getRow](#getRow_), [putRow](#putRow_)
 
 ## <a name="putRow_"></a> putRow
-putRow(y, new_row)
+putRow(y, new_row, padding='mirror')
 * Inserts `new_row` into the y'th row.
 
 **Parameters:**
 * **y (integer scalar)** : Where the row should be inserted
 * **new_row(1D Image Object)** : The row which should be inserted
+* **padding (string)** : The type of padding that should be applied when extracting regions that are outside the image. Default is `'mirror'`, which mirrors the image on its edges; `'repeat'` will repeat the image on its edges; `'zero'` will return '0' for pixels that are outside the image.
 
 **See also:** [getRow](#getRow_), [putColumn](#putColumn_)
 
 ## <a name="putColumn_"></a> putColumn
-putColumn(x, new_column)
+putColumn(x, new_column, padding='mirror')
 * Inserts `new_column` into the x'th column.
 
 **Parameters:**
 * **x (integer scalar)** : Where the column should be inserted
 * **new_column(1D Image object)** : The column which should be inserted
+* **padding (string)** : The type of padding that should be applied when extracting regions that are outside the image. Default is `'mirror'`, which mirrors the image on its edges; `'repeat'` will repeat the image on its edges; `'zero'` will return '0' for pixels that are outside the image.
 
 **See also:** [getRow](#getRow_), [putRow](#putRow_)
 
